@@ -64,7 +64,7 @@ jobs:
         if: always()
 
       - name: Generate coverage report
-        uses: danielpalme/ReportGenerator-GitHub-Action@ee0ae774f6d3afedcbd1683c1ab21b83670bdf8e # v5
+        uses: danielpalme/ReportGenerator-GitHub-Action@254e112b8bf6be39303adac2af5e31ee84b48b70 # v5
         with:
           reports: '**/coverage.cobertura.xml'
           targetdir: ${{ github.workspace }}/results/coverage
